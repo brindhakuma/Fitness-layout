@@ -1,0 +1,1177 @@
+body{
+    min-width: 1300px;
+    margin: 0 auto;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.logo img{
+    width: 150px;
+    height: 120px;
+}
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    cursor: pointer;
+}
+.links ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.links ul li{
+    font-weight: 600;
+    font-size: large;
+}
+.links ul a{
+    text-decoration: none;
+    color: black;
+}
+.icons{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+.heart{
+    margin-top: 25px;
+}
+.notification{
+    margin-top: 25px;
+}
+.searchicon{
+    width: 35px;
+}
+.searchbox{
+    display: flex;
+    justify-content: center;
+    margin-top: -60px;
+}
+.searchinput input{
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.searchinput input::placeholder{
+    font-size: larger;
+    color: black;
+}
+.searchbutton{
+    position: relative;
+    left: -45px;
+    top: 7px;
+}
+.gymtrainer img{
+    width: 100%;        
+    height: 700px;
+}
+.gymtrainer{
+    margin-top: 40px;
+   
+}
+.manygirls img{
+    width: 150px;
+}
+.manygirls .plus{
+    width: 50px;
+    position: relative;
+    left: -15px;
+}
+.journey{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.start{
+    text-align: center;
+    position: relative;
+    top: -600px;
+    color: white;
+}
+.firstpara{
+    font-size: 50px;
+    font-weight: 600;
+}
+.secondpara{
+    font-size: 45px;
+    padding-right: 220px;
+    font-weight: 600;
+}
+.startbtn{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-weight: 500;
+    font-size: large;
+     width: 200px;
+     font-weight: 550;
+}
+.enquirybtn{
+     padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    width: 200px;
+    font-weight: 500;
+    font-size: large;
+    font-weight: 550;
+}
+.arrow{
+    position: relative;
+    left: -60px;
+    top: 17px;
+}
+.expert img{
+    width: 150px;
+}
+.expert{
+    border: 1px solid white;
+    padding: 15px;
+    box-shadow: 5px 4px 8px rgba(0,0,0,0.6);
+    width: 150px;
+    height: 220px;
+    border-radius: 10px;
+}
+.trainers{
+    display: flex;
+    justify-content: space-around;
+}
+.aboutus{
+    margin-top: 55px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    /* align-items: center; */
+    height: 300px;
+}
+.about img{
+    width: 700px;
+    height: 300px;   
+}
+.us{
+    width: 450px;
+    padding-right: 100px;
+    line-height: 1.5;
+    font-size: larger;
+}
+.yoga img{
+    width: 180px;
+    
+}
+.yoga p{
+    font-size: small;
+}
+.yoga{
+    border: 1px solid white;
+    padding: 0 45px;
+    box-shadow: 5px 5px 8px rgba(0,0,0,0.4);
+    width: 200px;
+    height: 440px;
+    border-radius: 10px;
+    text-align: center;
+}
+.programs{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.redheart img{
+    width: 15px;
+    position: relative;
+    left: 205px;
+    top: 5px;
+    background-color: rgb(247, 190, 190);
+    padding: 7px;
+}
+.yoga button{
+    padding: 7px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    width: 150px;
+}
+.for{
+    font-weight: 550;
+}
+.forone{
+    color: rgb(235, 55, 36);
+    font-weight: 550;
+}
+.plans{
+    border: 1px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    width: 350px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+.plans ul{
+    list-style: none;
+    text-align: left;
+}
+.limited{
+    padding-left: 55px;
+}
+.basichead{
+    padding-right: 102px;
+    font-size: larger;
+    font-weight: 600;
+}
+.month{
+    font-weight: 550;
+    color: gray;
+}
+.months{
+    font-weight: 550;
+    color: royalblue;
+
+}
+.no{
+    border: none;
+    width: 120px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.noone{
+    border: none;
+    width: 150px;
+    background-color: royalblue;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.subs{
+    border: none;
+    width: 120px;
+    padding:7px;
+    background-color: rgb(235, 52, 15);
+    color: white;
+    border-radius: 5px;
+}
+.monthsone{
+    font-weight: 550;
+    color: rgb(235, 38, 38);
+}
+.days{
+    border: none;
+    width: 150px;
+    background-color: rgb(245, 60, 60);
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.standard{
+    display: flex;
+    justify-content: space-around;
+
+}
+.emma img{
+    border-radius: 15px;
+    position: relative;
+    top: 15px;
+    width: 300px;
+    height: 460px;
+}
+.emma{
+    border: 1px solid black;
+    width: fit-content;
+    height: 470px;
+    border-radius: 11px;
+}
+.heading{
+    
+    color: rgb(235, 66, 47);
+    font-weight: 600;
+}
+.extra{
+    font-size: 10px;
+    color: rgb(235, 66, 47);
+}
+.nutrition{
+    display: flex;
+    justify-content: space-around;
+}
+.people p{
+    text-align: center;
+}
+.answer{
+    padding-left: 50px;
+}
+.faq{
+    padding: 10px;
+    border: 1px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    align-items: center;
+    box-sizing: content-box;
+    padding: 50px;
+}
+.asked{
+    width: 900px;
+    padding-left: 300px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+footer{
+    border: 2px solid gray;
+}
+.foot{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+.list {
+    display: flex;
+}
+
+.list ul{
+    list-style: none;
+}
+.list ul li{
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);   
+}
+.footlogo img{
+    width: 250px;
+}
+.footimg img{
+    width: 250px;
+}
+.terms{
+    display: flex;
+    justify-content: space-around;
+    padding-left: 400px;
+    font-size: small;
+    font-weight: 600;
+}
+.prog{
+    display: grid;
+    grid-template-areas: "sidebar main main";
+    grid-template-columns: 250px 1fr 1fr;
+    gap: 200px;
+}
+aside{
+    grid-area: sidebar;
+    border: 1px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    width: fit-content;
+    border-radius: 10px;
+
+}
+main{
+   grid-area: main;
+   
+}
+.submitbtn button{
+    cursor: pointer;
+}
+aside .sides{
+    width: 350px;
+    position: relative;
+    top: 55px;
+    height: 140vh;
+}
+.fitnessman{
+    border: 1px solid white;
+    box-shadow: 5px 4px 8px rgba(0,0,0,0.6);
+    width: fit-content;
+    border-radius: 10px;
+    
+}
+.fitnessman .btn button{
+    cursor: pointer;
+}
+.startprogram button{
+    cursor: pointer;
+}
+.first{
+    overflow-y: hidden;
+   display: flex;
+    gap: 100px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 25px;
+}
+.first::-webkit-scrollbar{
+    display: none;
+}
+
+.fitnessman img{
+    width: 250px;
+}
+.fitnessman p{
+    font-size: small;
+    line-height: 0.5;
+    padding-left: 55px;
+    margin-top: -5px;
+}
+.fitnessman button{
+    background-color: black;
+    color: white;
+    width: 150px;
+    padding: 4px;
+    border-radius: 10px;
+    
+}
+.btn{
+    padding-left: 45px;
+}
+.heartone img{
+    width: 20px;
+    position: relative;
+    top: -200px;
+    left: 220px;
+}
+.track img{
+    width: 750px;
+    height: 400px;
+}
+.track{
+    align-items: center;
+    text-align: center;
+}
+.guide{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.progress{
+    display: flex;
+    font-size: larger;
+    line-height: 2;
+}
+.progress img{
+    width: 25px;
+}
+.assessment{
+    display: flex;
+    justify-content: space-around;
+}
+.graph img{
+    width: 350px;
+}
+.baseline{
+    font-size: larger;
+    line-height: 2;
+}
+.meetings{
+    display: flex;
+    justify-content: space-around;
+    padding: 45px;
+}
+.meetings ul{
+    list-style: none;
+    line-height: 4;
+}
+.blogging{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 55px;
+    margin-bottom: 70px;
+}
+.blogging img{
+    width: 550px;
+}
+.topfive{
+    width: 500px;
+    line-height: 2;
+}
+.topfive p{
+    font-size: 20px;
+}
+.custom img{
+    height: 500px;
+    width: 100%;
+}
+.custom{
+    margin-top: 70px;
+}
+.romancity{
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 50px;
+}
+.road img{
+    width: 110px;
+}
+.socialicons img{
+    width: 35px;
+     padding: 5px;
+}
+.commute img{
+    width: 550px;
+}
+.activity{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.extradetails{
+    width: 80%;
+    padding-left: 120px;
+    margin-top: 70px;
+}
+.extradetails p{
+    font-size: 23px;
+}
+.commutedetails{
+    font-size: 20px;
+    margin-top: 35px;
+}
+.monthlyplan{
+    display: flex;
+    border: 1px solid white;
+    box-shadow: 0 4px 7px rgba(0,0,0,0.6);
+    padding: 10px;
+    border-radius: 15px;
+    justify-content: center;
+}
+.weeklyplan{
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.phone button{
+    padding: 10px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.phone{
+    margin-top: 30px;
+}
+.phone ul{
+    list-style: none;
+}
+.phone ul li{
+    line-height: 2.5;
+}
+.startprogram button{
+    padding: 25px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+    border-radius: 15px;
+}
+.startprogram{
+    margin-top: 100px;
+}
+.weightloss{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    line-height: 2;
+}
+.runners{
+    background-color: orangered;
+    color: white;
+    padding: 15px;
+    font-weight: 500;
+    
+}
+.boostenergy ul{
+    list-style: none;
+    padding-left: 250px;
+}
+.boostenergy ul li{
+    line-height: 3;
+}
+.runners .athletes{
+    width: 700px;
+    height: 400px;
+
+}
+.fivestars{
+
+    display: flex;
+    justify-content: space-between;
+}
+.typesofprog{
+    margin-top: 70px;
+    line-height: 1.2;
+    background-color: orangered;
+    color: white;
+    width: 350px;
+    align-items: center;
+    padding: 15px;
+    font-size: 20px;
+}
+.submitbtn button{
+    padding: 10px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    font-size: large;
+}
+.submitbtn{
+    margin-top: 60px;
+    padding-left: 205px;
+}
+.account{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 250px;
+    padding-left: 500px;
+    margin-top: 60px;
+}
+.personalinfo{
+    display: grid;
+    grid-template-areas: "side main main";
+    justify-content: space-around;
+    margin-bottom: 70px;
+}
+.inform{
+     grid-area: side;
+      width: 400px;
+    padding: 15px;
+}
+form{
+    grid-area: main;   
+}
+.labels{
+    display: flex;
+    gap: 50px;
+}
+.inform button{
+    width: 250px;
+    border: none;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    font-size: larger;
+}
+.manage{
+    padding-left: 70px;
+}
+.firstname input{
+     width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+.genz input{
+    width: 590px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+.genz button{
+    width: 190px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    font-size: larger;
+}
+form label{
+    font-size: larger;
+}
+.genz input::placeholder{
+    color: white;
+    font-size: larger;
+}
+.loggingout{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 50px;
+}
+.logoutbtn button{
+    width: 250px;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    font-size: larger;
+}
+.passmanage{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    gap: 180px;
+}
+.passwords form input{
+    width: 450px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: orangered;
+    border: none;   
+}
+.passwords form input::placeholder{
+    color: white;
+}
+.passwords button{
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    font-size: larger;
+    border: none;
+    background-color: orangered;   
+}
+table tr td img{
+    width: 150px;
+}
+table{
+    border-spacing: 15px;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    border-collapse: collapse;
+}
+table th{
+    background-color: orangered;
+    color: white;
+}
+th{
+    padding: 15px 30px;
+    font-size: 25px;
+    
+}
+td{
+    padding: 15px 30px;
+    font-size: 20px;
+    text-shadow: 0px 4px 8px rgba(0,0,0,0.6);
+    text-align: center;
+    
+}
+td button{
+    padding: 25px;
+    width: 200px;
+    background-color: orangered;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+.include ul{
+    list-style: none;
+}
+.include ul li{
+    line-height: 2;
+}
+
+.cards{
+    display: flex;
+    gap: 50px;
+} 
+.cards input{
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-bottom: 25px;
+}
+.proceedbtn button{
+    padding: 10px;
+    border: none;
+    width: 150px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    font-size: larger;
+}
+.proceedbtn{
+    padding-left: 450px;
+    margin-bottom: 50px;
+}
+.cardnumber{
+    padding-left: 600px;
+    margin-top: 150px;
+}
+.regbtn{
+    cursor: pointer;
+    height: 50px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    width: 150px;
+    border: none
+}
+.regist{
+    margin-top: 50px;
+}
+.registerfree{
+     box-shadow: 0 4px 8px rgba(0,0,0,0.6);   
+     padding: 25px;
+     border-radius: 10px;
+ }
+ .forms input{
+    padding: 11px;
+    border-radius: 10px;
+    border: 2px solid salmon;
+    margin-bottom: 10px;
+    width: 400px;
+ }
+ .logbtn{
+    padding: 11px;
+    border-radius: 11px;
+    background-color: orangered;
+    color: white;
+    font-weight: 550;
+    border: none;
+    cursor: pointer;
+    width: 150px;
+ }
+ .buttons{
+    display: flex;
+    gap: 50px;
+ }
+ .hrline{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+ }
+ .socialicons{
+    border: 2px solid salmon;
+    border-radius: 10px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    
+ }
+ .newaccount{
+    display: flex;
+    gap: 50px;
+    margin-top: 25px;
+    justify-content: center;
+ }
+ .newaccount a{
+    text-decoration: none;
+    color: gray;
+    margin-top: 15px;
+ }
+ .closebtn{
+    padding-left: 400px;
+    text-decoration: none;
+    font-size: x-large;
+    color: gray;
+ }
+ .loginfree{
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    margin-top: 175px;
+     top: 0;
+    left: 250px;
+    gap: 50px;
+    background: rgb(241, 244, 247);
+    padding: 45px;
+    z-index: 1100;
+    cursor: pointer;
+    display: none;
+ }
+ .girls img{
+    width: 450px;
+    height: 500px;
+ }
+.browndogs img{
+    width: 400px;
+    height: 400px;
+    border-radius: 11px;
+ }
+ .signdogs{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 190px;
+    position: absolute;
+    display: none;
+    top: 0;
+    left: 300px;
+    background-color: rgb(241, 244, 247);
+    padding: 75px;
+    z-index: 1;
+ }
+ .signup form input{
+    padding: 11px;
+    width: 350px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 2px solid salmon;
+ }
+ .movement img{
+    width: 550px;
+    height: 550px;
+ }
+.static img{
+    border: 2px dotted orange;
+    height: 545px;
+}
+.stable{
+    display: flex;
+    justify-content: center;
+    display: none;
+}
+ .signup button{
+    padding: 11px;
+    border-radius: 11px;
+    border: 2px solid salmon;
+    background: linear-gradient(to right,rgb(243, 55, 35),salmon);
+    color: white;
+    font-weight: 550;
+    
+ }
+ .upbtn{
+    padding-left: 35px;
+ }
+ .upbtn button{
+    width: 300px;
+    cursor: pointer;
+ }
+ .signbtn{
+    display: flex;
+    justify-content: space-around;
+ }
+.signup a{
+    text-decoration: none;
+    color: gray;
+    padding-left: 320px;
+    font-size: larger;
+}
+.signup{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 11px;
+}
+.loginsuccess{
+    background-color: orangered;
+    color: white;
+    font-size: 30px;
+    font-weight: 550;
+    padding: 125px;
+}
+.succeed{
+    display: flex;
+    justify-content: center;
+    top: 250px;
+    left: 250px;
+    position: absolute;
+    z-index: 1100;
+    background-color: aliceblue;
+    border: 12px solid aliceblue;
+    gap: 70px;
+    display: none;
+}
+.succeedone{
+    display: flex;
+    justify-content: center;
+    top: 250px;
+    left: 250px;
+    position: absolute;
+    z-index: 1100;
+    background-color: aliceblue;
+    border: 12px solid aliceblue;
+    gap: 70px;
+    display: none;
+}
+.debit{
+    display: flex;
+    justify-content: space-evenly;
+    font-weight: 500;
+}
+.googlepay{
+    width: 350px;
+    background-color: aliceblue;
+    border-radius: 10px;
+
+}
+.upi{
+    padding-left: 650px;
+    margin-bottom: 140px;
+    display: none;
+    z-index: 9999;
+    position: absolute;
+    top: 500px;
+    left: 300px;
+}
+.pay{
+    
+    font-size: 20px;
+    font-weight: 600;
+}
+.pays{
+    display: flex;
+    justify-content: center;
+}
+.dropdowns{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+.downimg{
+    margin-top: 20px;
+    
+}
+.donepayment{
+    text-align: center;
+    border: 2px solid rgb(229, 223, 223);
+    display: inline-block;
+    padding: 25px;
+    margin-bottom: 55px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    
+}
+.donepayment p{
+    font-size: larger;  
+}
+.orderplaced{
+    padding-left: 600px;
+}
+.instantside{
+    display: none;
+    position: absolute;
+    top: 150px;
+    left: 0;
+    z-index: 9999;
+}
+.instantside .typesofprog{
+    width: 320px;
+}
+#filtercategory{
+    cursor: pointer;
+}
+.fatburning{
+    display: flex;
+    justify-content: space-around;
+}
+.fatburning ul{
+    list-style: none;
+   
+}
+.fatburning ul li{
+    padding: 10px;
+}
+.mealtimetable{
+    display: flex;
+    justify-content: space-around;
+}
+.mealtimetable ul{
+    list-style: none;
+}
+.mealtimetable ul li{
+    padding: 15px;
+}
+.mealone{
+    margin-top: 50px;
+}
+.mealone ul li{
+    padding: 35px;
+}
+.dining{
+    font-size: large;
+    font-weight: 500;
+    color: orangered;
+}
+.kickstarts{
+    display: flex;
+    justify-content: space-around;
+}
+.kickstarts ul{
+    list-style: none;
+}
+.kickstarts ul li{
+    padding: 10px;
+}
+.news ul{
+    list-style: none;
+}
+.news{
+    padding-left: 500px;
+}
+.news ul li{
+    padding: 10px;
+}
+.accounting{
+    position: absolute;
+    top: 155px;
+    width: 280px;
+    z-index: 9999;
+    background-color: aliceblue;
+    left: 955px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    display: none;
+}
+.accounting ul{
+    list-style: none;
+}
+.accounting ul li{
+    line-height: 1.5;
+
+}
+.accounting a{
+    text-decoration: none;
+    color: black;
+}
+.journals{
+    position: absolute;
+    top: 200px;
+    left: 405px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+    display: none;
+    z-index: 9999;
+    border: 1px solid black;
+}
+.journals p{
+    line-height: 0.5;
+}
+.slides img{
+    width: 250px;
+    height: 150px;
+}
+.container{
+    
+    position: relative;
+}
+.slider{
+    display: flex;
+    gap: 25px;
+    animation: moveleft 5s linear infinite alternate;
+    width: max-content;
+}
+.slides p{
+    font-size: small;
+    color: orangered;
+    font-weight: 600;
+}
+.container{
+    overflow-x: hidden;
+}
+.logoutbtn button{
+    cursor: pointer;
+}
+.manage button{
+    cursor: pointer;
+}
+#write{
+    font-weight: bold;
+}
+@keyframes moveleft{
+    0%{
+        transform: translateX(5%);
+    }
+    100%{
+        transform: translateX(calc(-10%));
+    }
+}
